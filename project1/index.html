@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bus Booking Project</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .project-page {
+      min-height: 100vh;
+      background: #2c2c2c; /* same as About Me */
+      color: #ffffff;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 60px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .project-wrap { max-width: 1000px; width: 100%; position: relative; z-index: 1; }
+    .project-image {
+      width: min(900px, 90vw);
+      max-height: 480px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto 20px auto;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(0,0,0,.45);
+      background: rgba(255,255,255,.05);
+    }
+    .project-title { font-size: 34px; margin: 10px 0 8px; position: relative; }
+    .project-bio { color: #e0e0e0; line-height: 1.8; max-width: 850px; margin: 0 auto; }
+    .back-link { display:inline-block; margin-top: 22px; padding: 10px 16px; background:#0091ff; color:#fff; text-decoration:none; border-radius:6px; }
+    .back-link:hover { background:#e68900; }
+
+    /* Decorative shapes - background */
+    .project-page::before {
+      content: '';
+      position: absolute;
+      top: 18%; left: 8%;
+      width: 120px; height: 120px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      animation: float 6s ease-in-out infinite;
+    }
+    .project-page::after {
+      content: '';
+      position: absolute;
+      bottom: 12%; right: 10%;
+      width: 90px; height: 90px;
+      background: rgba(255,255,255,0.08);
+      transform: rotate(45deg);
+      animation: float 8s ease-in-out infinite reverse;
+    }
+
+    /* Decorative shapes - near content */
+    .project-wrap::before {
+      content: '';
+      position: absolute;
+      top: -20px; right: 20%;
+      width: 70px; height: 70px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 20px;
+      animation: float 7s ease-in-out infinite;
+    }
+    .project-wrap::after {
+      content: '';
+      position: absolute;
+      bottom: -10px; left: 15%;
+      width: 140px; height: 44px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 22px;
+      animation: float 9s ease-in-out infinite reverse;
+    }
+
+    .project-title::before {
+      content: '';
+      position: absolute;
+      top: -18px; left: -30px;
+      width: 22px; height: 22px;
+      background: rgba(0,145,255,0.2);
+      transform: rotate(45deg);
+      animation: spin 10s linear infinite;
+    }
+    .project-title::after {
+      content: '';
+      position: absolute;
+      top: -18px; right: -30px;
+      width: 14px; height: 14px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 50%;
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+
+    /* Animations reused from About Me */
+    @keyframes float { 0%,100%{ transform: translateY(0) rotate(0deg);} 50%{ transform: translateY(-18px) rotate(10deg);} }
+    @keyframes pulse { 0%,100%{ transform: scale(1); opacity: .7;} 50%{ transform: scale(1.2); opacity: 1;} }
+    @keyframes spin { 0%{ transform: rotate(45deg);} 100%{ transform: rotate(405deg);} }
+  </style>
+</head>
+<body>
+  <main class="project-page">
+    <div class="project-wrap">
+      <!-- Project preview image -->
+      <img src="../profilepic/BusBooking.png" alt="Bus Booking Preview" class="project-image">
+      <h1 class="project-title">Bus Booking Project</h1>
+      <p class="project-bio">
+        A bus booking interface concept that displays daily schedules, origins, destinations, and route descriptions
+        with clear actions to view schedules, book tickets, and manage bookings. The layout focuses on readability,
+        consistent spacing, and a friendly call-to-action flow across desktop and mobile.
+      </p>
+      <a href="../index.html#portfolio" class="back-link">← Back to Portfolio</a>
+    </div>
+  </main>
+</body>
+</html>
+
